@@ -1,0 +1,300 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iLearnu - Learning Management System</title>
+    <link rel="stylesheet" href="StyleSheet1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>Laguna University</h1>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-item active" data-section="modules">
+
+                    <span>Modules</span>
+                </button>
+                <button class="nav-item" data-section="worksheets">
+
+                    <span>Worksheets</span>
+                </button>
+                <button class="nav-item" data-section="visual-aids">
+
+                    <span>Visual Aids</span>
+                </button>
+                <button class="nav-item" data-section="videos">
+
+                    <span>Videos & Tutorials</span>
+                </button>
+                <button class="nav-item" data-section="reading">
+
+                    <span>Reading Materials</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="logout-btn">
+
+                    Logout
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-left">
+                    <h2 id="section-title">Modules</h2>
+                </div>
+                <div class="header-right">
+                    <div class="user-profile">
+                        <div class="avatar"></div>
+                        <div class="user-info">
+                            <!-- CHANGE: Made name and role dynamic -->
+                            <p class="user-name" id="displayName">Student</p>
+                            <p class="user-role" id="displayGrade">Grade</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content">
+
+                <section id="modules" class="section active">
+                    <div class="section-header">
+                        <h3>Modules</h3>
+                        <p>Start your learning journey with our structured modules</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h4>Module 1</h4>
+                            <p>Module bro</p>
+                            <div class="card-footer">
+                                <span class="progress">0/0 completed</span>
+                                <button class="btn btn-primary">Open</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h4>Module 2</h4>
+                            <p>Module na naman</p>
+                            <div class="card-footer">
+                                <span class="progress">0/0 completed</span>
+                                <button class="btn btn-primary">Open</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h4>Module 3</h4>
+                            <p>More module</p>
+                            <div class="card-footer">
+                                <span class="progress">0/0 completed</span>
+                                <button class="btn btn-primary">Open</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h4>Module 4 </h4>
+                            <p>Module</p>
+                            <div class="card-footer">
+                                <span class="progress">0/0 completed</span>
+                                <button class="btn btn-primary">Open</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <section id="worksheets" class="section">
+                    <div class="section-header">
+                        <h3>Worksheets</h3>
+                        <p>Worksheeeeeeets</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">📄</div>
+                            <h4>Worksheet 1</h4>
+                            <p>open open </p>
+                            <div class="card-footer">
+                                <span class="progress">PDF • 5 MB</span>
+                                <button class="btn btn-primary">Download</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📄</div>
+                            <h4>Worksheet 2</h4>
+                            <p>open</p>
+                            <div class="card-footer">
+                                <span class="progress">PDF • 7 MB</span>
+                                <button class="btn btn-primary">Download</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📄</div>
+                            <h4>Worksheet 3</h4>
+                            <p>open</p>
+                            <div class="card-footer">
+                                <span class="progress">PDF • 8 MB</span>
+                                <button class="btn btn-primary">Download</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📄</div>
+                            <h4>Worksheet 4</h4>
+                            <p>OPENNNNN</p>
+                            <div class="card-footer">
+                                <span class="progress">PDF • 10 MB</span>
+                                <button class="btn btn-primary">Download</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="visual-aids" class="section">
+                    <div class="section-header">
+                        <h3>Visual Aids</h3>
+                        <p>Diagrams and infographics to enhance understanding</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">🎨</div>
+                            <h4>Diagram 1</h4>
+                            <p>idk</p>
+                            <div class="card-footer">
+                                <span class="progress">Interactive</span>
+                                <button class="btn btn-primary">View</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎨</div>
+                            <h4>Diagram 2</h4>
+                            <p>idk</p>
+                            <div class="card-footer">
+                                <span class="progress">Interactive</span>
+                                <button class="btn btn-primary">View</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎨</div>
+                            <h4>Diagram 3</h4>
+                            <p>idk</p>
+                            <div class="card-footer">
+                                <span class="progress">Interactive</span>
+                                <button class="btn btn-primary">View</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎨</div>
+                            <h4>Diagram 4</h4>
+                            <p>idk</p>
+                            <div class="card-footer">
+                                <span class="progress">Interactive</span>
+                                <button class="btn btn-primary">View</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="videos" class="section">
+                    <div class="section-header">
+                        <h3>Videos & Tutorials</h3>
+                        <p>Watch video lessons and tutorials</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">🎥</div>
+                            <h4>Tutorial 1</h4>
+                            <p>Watch</p>
+                            <div class="card-footer">
+                                <span class="progress">15:00</span>
+                                <button class="btn btn-primary">Watch</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎥</div>
+                            <h4>Tutorial 2</h4>
+                            <p> watch </p>
+                            <div class="card-footer">
+                                <span class="progress">20:00</span>
+                                <button class="btn btn-primary">Watch</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎥</div>
+                            <h4>Tutorial 3</h4>
+                            <p>watch</p>
+                            <div class="card-footer">
+                                <span class="progress">25:00</span>
+                                <button class="btn btn-primary">Watch</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎥</div>
+                            <h4>Tutorial 4</h4>
+                            <p> di ko alm </p>
+                            <div class="card-footer">
+                                <span class="progress">18:00</span>
+                                <button class="btn btn-primary">Watch</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <section id="reading" class="section">
+                    <div class="section-header">
+                        <h3>Reading Materials</h3>
+                        <p>Essential reading resources and documentation</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h4>Chapter 1</h4>
+                            <p>Read mo</p>
+                            <div class="card-footer">
+                                <span class="progress">15 pages</span>
+                                <button class="btn btn-primary">Read</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h4>Chapter 2</h4>
+                            <p>Read again bruh</p>
+                            <div class="card-footer">
+                                <span class="progress">20 pages</span>
+                                <button class="btn btn-primary">Read</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h4>Chapter 3</h4>
+                            <p>idk anymore HAha</p>
+                            <div class="card-footer">
+                                <span class="progress">18 pages</span>
+                                <button class="btn btn-primary">Read</button>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h4>Panoorin</h4>
+                            <p> read</p>
+                            <div class="card-footer">
+                                <span class="progress">25 pages</span>
+                                <button class="btn btn-primary">Read</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="Script1.js"></script>
+</body>
+</html>
